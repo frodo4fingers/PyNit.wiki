@@ -17,6 +17,8 @@ _what to do for preparation?_
 	- you can implement all PyNit functions in ObMenu
 	- be careful how you build that and respect the keyword!! 	again **read comments from line 63**
 	- you can start/stop any PyNit action from ObMenu
+8. Example
+![image](https://raw.githubusercontent.com/frodo4fingers/PyNit/master/PyNit_closeup.png)
 
 _what is possible?_
 ---------------------
