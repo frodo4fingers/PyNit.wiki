@@ -8,11 +8,12 @@ This Script is easy to use - it allows to manage wallpapers from ObMenu. So..
 _what to do for preparation?_
 ---------------------
 1. download it
-2. change the paths in the main function of the script (paths for your wallpaper storage, nitrogen cfgs and your menu.xml
-3. change the keyword in the main function and please have a **look in line 63 and read through the commented sections thoroughly**!!
-4. _from here it is ready to run_ from terminal
-5. just to be sure: PLS BACKUP YOUR CFGs AND MENU.XML
-6. bind it in ObMenu?
+2. download [PIL - the Python Imaging Library](https://github.com/python-pillow/Pillow) (just for transition mode)
+3. change the paths in the main function of the script (paths for your wallpaper storage, nitrogen cfgs and your menu.xml
+4. change the keyword in the main function and please have a **look in line 63 and read through the commented sections thoroughly**!!
+5. _from here it is ready to run_ from terminal
+6. just to be sure: PLS BACKUP YOUR CFGs AND MENU.XML
+7. bind it in ObMenu?
 	- you can implement all PyNit functions in ObMenu
 	- be careful how you build that and respect the keyword!! 	again **read comments from line 63**
 	- you can start/stop any PyNit action from ObMenu
