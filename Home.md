@@ -7,17 +7,18 @@ This Script is easy to use - it allows to manage wallpapers from ObMenu. So..
 
 _what to do for preparation?_
 ---------------------
-1. download it
+1. download PyNit
 2. download [PIL - the Python Imaging Library](https://github.com/python-pillow/Pillow) (just for transition mode)
-3. change the paths in the main function of the script (paths for your wallpaper storage, nitrogen cfgs and your menu.xml
-4. change the keyword in the main function and please have a **look in line 63 and read through the commented sections thoroughly**!!
-5. _from here it is ready to run_ from terminal
-6. just to be sure: PLS BACKUP YOUR CFGs AND MENU.XML
-7. bind it in ObMenu?
+3. download [natsorted](https://pypi.python.org/pypi/natsort) ...but that is optional
+4. change the paths in the main function of the script (paths for your wallpaper storage, nitrogen cfgs and your menu.xml
+5. change the keyword in the main function and please have a **look in line 63 and read through the commented sections thoroughly**!!
+6. _from here it is ready to run_ from terminal
+7. just to be sure: PLS BACKUP YOUR CFGs AND MENU.XML
+8. bind it in ObMenu?
 	- you can implement all PyNit functions in ObMenu
 	- be careful how you build that and respect the keyword!! 	again **read comments from line 63**
 	- you can start/stop any PyNit action from ObMenu
-8. Example
+9. Example
 ![image](https://raw.githubusercontent.com/frodo4fingers/PyNit/master/PyNit_closeup.png)
 
 _what is possible?_
@@ -56,6 +57,7 @@ what i fixed
 ----------------------
 - writing to/ deleting from your xml-file is now bug free!!
 - the backup function won't backup the backups
+- alphanumerical sort the wallpapers for ObMenu
 - four letter ending graphic files (tiff, jpeg)
 
 what i want to do
