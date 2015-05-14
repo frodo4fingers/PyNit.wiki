@@ -56,8 +56,8 @@ what i fixed
 ----------------------
 - writing to/ deleting from your xml-file is now bug free!!
 - the backup function won't backup the backups
+- four letter ending graphic files (tiff, jpeg)
 
 what i want to do
 ----------------------
 - spaces in filenames
-- four letter ending graphic files (tiff, jpeg)
