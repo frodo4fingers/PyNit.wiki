@@ -11,7 +11,7 @@ _what to do for preparation?_
 2. download [PIL - the Python Imaging Library](https://github.com/python-pillow/Pillow) (just for transition mode)
 3. download [natsorted](https://pypi.python.org/pypi/natsort) ...but that is optional
 4. change the paths in the main function of the script (paths for your wallpaper storage, nitrogen cfgs and your menu.xml
-5. change the keyword in the main function and please have a **look in line 63 and read through the commented sections thoroughly**!!
+5. change the keyword in the main function and please have a **look in line 73 and read through the commented sections thoroughly**!!
 6. _from here it is ready to run_ from terminal
 7. just to be sure: PLS BACKUP YOUR CFGs AND MENU.XML
 8. bind it in ObMenu?
