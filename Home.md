@@ -53,13 +53,6 @@ PyNit.py -r -s [X]
 PyNit.py -T -t [X] -s [X] -z [(X,Y)]
 ```
 
-what i fixed
-----------------------
-- writing to/ deleting from your xml-file is now bug free!!
-- the backup function won't backup the backups
-- alphanumerical sort the wallpapers for ObMenu
-- four letter ending graphic files (tiff, jpeg)
-
 what i want to do
 ----------------------
-- spaces in filenames
+- possible whitespace in filenames
